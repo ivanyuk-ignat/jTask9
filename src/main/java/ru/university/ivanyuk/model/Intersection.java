@@ -65,4 +65,7 @@ public class Intersection {
     public int getStepCount() { return stepCount; }
     public void nextStep() { stepCount++; }
     public int nextVehicleSeq() { return seq++; }
+    public void setStepCount(int stepCount) { this.stepCount = stepCount; }
+    public int getSeq() { return seq; }
+    public void setSeq(int seq) { this.seq = seq; }
 }
