@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_DB: intersection
+      POSTGRES_USER: intersection
+      POSTGRES_PASSWORD: intersection
+    ports:
+        - "5432:5432"
