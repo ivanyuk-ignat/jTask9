@@ -1,5 +1,6 @@
 package ru.university.ivanyuk.service;
 
+import org.springframework.stereotype.Service;
 import ru.university.ivanyuk.exception.IntersectionNotFoundException;
 import ru.university.ivanyuk.exception.InvalidDataException;
 import ru.university.ivanyuk.model.Intersection;
@@ -16,6 +17,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
+@Service
 public class SimulationService {
     private final IntersectionRepository repository;
 

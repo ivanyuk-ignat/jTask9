@@ -1,5 +1,6 @@
 package ru.university.ivanyuk.repository;
 
+import org.springframework.stereotype.Repository;
 import ru.university.ivanyuk.model.Intersection;
 import ru.university.ivanyuk.model.IntersectionType;
 import ru.university.ivanyuk.model.Maneuver;
@@ -20,6 +21,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
+@Repository
 public class IntersectionRepositoryDatabaseImpl implements IntersectionRepository {
     private final DataSource dataSource;
 
