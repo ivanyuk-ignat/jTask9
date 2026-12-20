@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: jTask9
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/intersection
+    username: intersection
+    password: intersection
+
+  sql:
+    init:
+      mode: always
